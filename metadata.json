@@ -1,0 +1,6 @@
+{
+  "name": "Condominium Manager (Tauri Prototype)",
+  "description": "A desktop application prototype for condominium managers, featuring React frontend and simulated Rust/Tauri backend commands for CSV/Excel parsing and PDF generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
